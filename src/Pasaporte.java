@@ -8,7 +8,7 @@ public class Pasaporte {
     private boolean estaVigente;
 
     //Constructores
-    Pasaporte (String numero,
+    public Pasaporte (String numero,
                String nacionalidad,
                LocalDate fechaEmision,
                LocalDate fechaVencimiento,
@@ -52,16 +52,5 @@ public class Pasaporte {
     }
     public void setEstaVigente(boolean estaVigente) {
         this.estaVigente = estaVigente;
-    }
-
-    @Override
-    public String toString() {
-        return "Pasaporte{" +
-                "numero='" + numero + '\'' +
-                ", nacionalidad='" + nacionalidad + '\'' +
-                ", fechaEmision=" + fechaEmision +
-                ", fechaVencimiento=" + fechaVencimiento +
-                ", estaVigente=" + estaVigente +
-                '}';
     }
 }

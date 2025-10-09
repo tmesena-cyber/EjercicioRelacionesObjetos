@@ -4,7 +4,6 @@ public class Persona {
     private String nombre;
     private String apellidos;
     private Pasaporte pasaporte;
-    private Persona persona;
     private Mascota miMascota;
     private MaquinaSoldar welder;
 
